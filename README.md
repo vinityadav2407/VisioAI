@@ -74,19 +74,17 @@ Example server/.env
 
 ```base
 PORT=4000
-MONGO_URI=your-mongodb-uri
 JWT_SECRET=your-jwt-secret
+MONGODB_ATLAS_URL='mongodb+srv://XYZ'
 
 # Razorpay
 RAZORPAY_KEY_ID='your-razorpay-key'
 RAZORPAY_SECRET='your-razorpay-secret'
+CURRENCY="INR"
 
 # ClipDrop
 CLIPDROP_API='your-clipdrop-api-key'
 
-JWT_SECRET='XYZ'
-MONGODB_ATLAS_URL='mongodb+srv://XYZ'
-CURRENCY="INR"
 
 ```
 
@@ -110,6 +108,8 @@ Start frontend
 cd ../client
 npm run dev
 ```
+## 📸 See live
+- **Visit the my project :** [CreativPicAI](https://creativpicai-1-frontend.onrender.com/)
 ## 💡 Usage
 
 - Register/Login to the platform.
